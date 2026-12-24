@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-labelledby="title">
+  <title id="title">Always learning. Always building. Always evolving.</title>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse" x="3" y="3">
+      <circle cx="1" cy="1" r="1" fill="#8aac9b" opacity=".44"/>
+    </pattern>
+  </defs>
+
+  <rect x=".5" y=".5" width="839" height="247" rx="21.5" fill="#f3f7f2" stroke="#cbdcd1"/>
+  <rect x="516" y="22" width="300" height="204" rx="10" fill="url(#grid)"/>
+
+  <path d="M550 190H577C621 190 618 123 672 123H690C744 123 748 59 798 59H811" fill="none" stroke="#53987e" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M577 190C621 190 628 208 672 208H746M672 123C717 123 725 144 769 144H797" fill="none" stroke="#9cbfac" stroke-width="1.5" stroke-dasharray="3 5" stroke-linecap="round"/>
+  <g fill="#f3f7f2" stroke="#327e64" stroke-width="2">
+    <circle cx="577" cy="190" r="5"/>
+    <circle cx="672" cy="123" r="5"/>
+    <circle cx="798" cy="59" r="10" stroke="#9cbfac"/>
+    <circle cx="798" cy="59" r="5" fill="#327e64"/>
+  </g>
+
+  <text x="36" y="48" fill="#446557" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="2.2">@NNNEUEER</text>
+  <text fill="#122b24" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="47" font-weight="650" letter-spacing="-1.6">
+    <tspan x="34" y="105">Always learning.</tspan>
+    <tspan x="34" y="155">Always building.</tspan>
+    <tspan x="34" y="205" fill="#176851">Always evolving.</tspan>
+  </text>
+</svg>
