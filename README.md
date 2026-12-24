@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-I'm **JiaQiang Tian**, an undergraduate at **Northeastern University (China)**. I'm exploring backend engineering, distributed systems, and how AI agents are built and evaluated. I learn best by building projects and following the questions they raise across the stack.
+I'm an undergraduate at **Northeastern University (China)**. I'm exploring backend engineering, distributed systems, and how AI agents are built and evaluated. I learn best by building projects and following the questions they raise across the stack.
 
 ## Currently Exploring
 
